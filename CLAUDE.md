@@ -5,7 +5,7 @@ Guía para Claude Code al trabajar en este repositorio.
 ## Qué es esto
 
 Repositorio del curso **Seminario de Ingeniería de Software**. Nació el 2026-09-29
-como copia de `FlutterLearning` (Aplicaciones Móviles): misma app, mismo tema azul y,
+como copia de `AppMoviles` (Aplicaciones Móviles): misma app, mismo tema azul y,
 de arranque, las mismas lecciones. Ese mismo día se vació `toc.md` y el temario se
 empezó a armar **sesión por sesión** a partir del plan de curso (ver *Temario* abajo).
 Contiene:
@@ -41,7 +41,7 @@ reusar `facelogprueba` ni `computacion-fcc47`) aparece el botón. `courseId` es
 
 Todo lo que no sea contenido, tema, remotos o esta puerta opcional debe mantenerse
 **idéntico** a los otros cursos — ver el `CLAUDE.md` de la carpeta contenedora
-`CoursesPlatform/`.
+`Docencia/`.
 
 ## Comandos (desde `classnotesapp/`)
 
@@ -125,7 +125,7 @@ Móviles: hay que fijar las fechas del Seminario antes de que la analítica sirv
 
 ### Reutilizar lecciones de Aplicaciones Móviles
 
-- La lección se copia de `FlutterLearning/content/` con el **mismo nombre de archivo y el
+- La lección se copia de `AppMoviles/content/` con el **mismo nombre de archivo y el
   mismo id**. Así una misma lección tiene el mismo id en los dos cursos, y comparar su uso
   entre cursos es unir por id.
 - Lo que cambia es la **sección** del `toc.md`, no el archivo. Ejemplos: la sección
@@ -176,7 +176,7 @@ Cómo se hacen:
   con el `id`), por pasos de duración fija. Si la raíz declara `data-steps` y
   `data-step-seconds`, el visor (`SvgBlock.jsx`) añade debajo los botones de anterior,
   reproducir/pausar y siguiente; toda animación que siga los pasos debe durar exactamente
-  `pasos × segundos`. Ejemplo y generador: `FlutterLearning/tools/bloc_figuras.py`.
+  `pasos × segundos`. Ejemplo y generador: `AppMoviles/tools/bloc_figuras.py`.
 
 ### Consola: siempre en un frame SVG
 
@@ -593,7 +593,7 @@ Documentación completa en `analitics/` de la carpeta contenedora. Lo que vive a
 - `src/auth/` — login con Google, perfil y consentimientos. Proyecto Firebase
   por crear, `courseId: seminario`. Sin él la app corre sin puerta ni botón de login.
 
-Los tres son **idénticos byte a byte** a los de `Compunet2-252` (salvo `AuthGate.jsx`, `AccountMenu.jsx` y los textos de términos, por la puerta opcional); lo único que cambia son
+Los tres son **idénticos byte a byte** a los de `ComputacionInternetII` (salvo `AuthGate.jsx`, `AccountMenu.jsx` y los textos de términos, por la puerta opcional); lo único que cambia son
 `firebaseConfig.js`, `loginBranding.js`, `colors.js` y `aiCourseHint` en
 `content/config.js`. Cualquier cambio de plataforma se escribe una vez y se copia literal.
 
@@ -603,4 +603,4 @@ Los tres son **idénticos byte a byte** a los de `Compunet2-252` (salvo `AuthGat
 Computación en Internet II y Seminario, y guarda todo en el proyecto Firebase
 `computacion-fcc47`. Cualquier cambio se hace una vez y se copia literal a los tres
 repos. Detalle en la sección «Agenda común de presentaciones» del `CLAUDE.md` de
-`CoursesPlatform/`.
+`Docencia/`.
