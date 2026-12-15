@@ -40,8 +40,8 @@ reusar `facelogprueba` ni `computacion-fcc47`) aparece el botón. `courseId` es
 `seminario`.
 
 Todo lo que no sea contenido, tema, remotos o esta puerta opcional debe mantenerse
-**idéntico** a los otros cursos — ver el `CLAUDE.md` de la carpeta contenedora
-`Docencia/`.
+**idéntico** a los otros cursos — ver el `CLAUDE.md` del proyecto
+`~/Proyectos/Docencia` (se carga solo, vía `CLAUDE.local.md`).
 
 ## Comandos (desde `classnotesapp/`)
 
@@ -512,8 +512,7 @@ llevan la misma dirección.
    `raw.githubusercontent.com` sirve desde ahí.
 3. Actualizar `manifest.md` si la lección entra o sale del temario.
 4. Si cambiaste algo a mitad de semestre —moviste la lección de semana, la reescribiste,
-   añadiste una nueva—, anótalo en `analitics/schedule.md` § 4.3 de la carpeta
-   contenedora. Sin eso, el análisis ve el temario final y supone que siempre fue así.
+   añadiste una nueva—, anótalo en `~/Proyectos/Docencia/analitics/schedule.md` § 4.3. Sin eso, el análisis ve el temario final y supone que siempre fue así.
 
 ## Arquitectura
 
@@ -583,7 +582,7 @@ los otros, es un cambio de plataforma que se copia literal (`embedded.js`, `Them
 
 ## Módulos del estudio de investigación
 
-Documentación completa en `analitics/` de la carpeta contenedora. Lo que vive aquí:
+Documentación completa en `~/Proyectos/Docencia/analitics/`. Lo que vive aquí:
 
 - `src/analytics/` — sensado de interacciones (F1). **Nada se captura sin
   `students.analyticsConsent === true`**, que se recoge en la pantalla de términos y
@@ -603,4 +602,4 @@ Los tres son **idénticos byte a byte** a los de `ComputacionInternetII` (salvo 
 Computación en Internet II y Seminario, y guarda todo en el proyecto Firebase
 `computacion-fcc47`. Cualquier cambio se hace una vez y se copia literal a los tres
 repos. Detalle en la sección «Agenda común de presentaciones» del `CLAUDE.md` de
-`Docencia/`.
+`~/Proyectos/Docencia`.

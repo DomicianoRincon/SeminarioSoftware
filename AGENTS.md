@@ -7,14 +7,14 @@ Instrucciones y reglas para agentes de IA (Antigravity) que operan en este proye
 ## 1. Visión general del proyecto
 
 Este repositorio contiene el material y visor del curso **Seminario de Ingeniería de Software** (Especialidad: Desarrollo Frontend y Flutter):
-- [`classnotesapp/`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/classnotesapp): SPA en React + Vite + MUI para navegación interactiva de las notas.
-- [`content/`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/content): Lecciones en Markdown en la raíz del repositorio.
-- [`toc.md`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/toc.md): Tabla de contenidos oficial que alimenta la navegación.
-- [`manifest.md`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/manifest.md): Estado y correlación de sesiones entre el planeador y el visor.
-- [`docs/syllabus.md`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/docs/syllabus.md): Syllabus oficial (RAA, evaluación, unidades, lineamientos de IAG).
-- [`docs/planeador.md`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/docs/planeador.md): Planeador de curso (actividades en clase y fuera de clase por sesión).
-- [`presentaciones/sesionN/`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/presentaciones): Presentaciones Reveal.js publicadas junto al sitio.
-- [`tools/`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/tools): Generadores de figuras SVG (`console_frame.py`, `code_frame.py`, scripts por sesión).
+- [`classnotesapp/`](file:///Users/domicianorincon/GIT/SeminarioSoftware/classnotesapp): SPA en React + Vite + MUI para navegación interactiva de las notas.
+- [`content/`](file:///Users/domicianorincon/GIT/SeminarioSoftware/content): Lecciones en Markdown en la raíz del repositorio.
+- [`toc.md`](file:///Users/domicianorincon/GIT/SeminarioSoftware/toc.md): Tabla de contenidos oficial que alimenta la navegación.
+- [`manifest.md`](file:///Users/domicianorincon/GIT/SeminarioSoftware/manifest.md): Estado y correlación de sesiones entre el planeador y el visor.
+- [`docs/syllabus.md`](file:///Users/domicianorincon/GIT/SeminarioSoftware/docs/syllabus.md): Syllabus oficial (RAA, evaluación, unidades, lineamientos de IAG).
+- [`docs/planeador.md`](file:///Users/domicianorincon/GIT/SeminarioSoftware/docs/planeador.md): Planeador de curso (actividades en clase y fuera de clase por sesión).
+- [`presentaciones/sesionN/`](file:///Users/domicianorincon/GIT/SeminarioSoftware/presentaciones): Presentaciones Reveal.js publicadas junto al sitio.
+- [`tools/`](file:///Users/domicianorincon/GIT/SeminarioSoftware/tools): Generadores de figuras SVG (`console_frame.py`, `code_frame.py`, scripts por sesión).
 
 ### Alcance del bloque
 El docente tiene a cargo las **últimas 8 semanas del semestre** (semanas 9 a 16), correspondientes a las **Unidades 3 y 4** del syllabus.
@@ -72,10 +72,10 @@ npx vitest run <file> # Ejecutar un único archivo de pruebas
 
 | Documento | Función | Autoridad |
 |---|---|---|
-| [`docs/syllabus.md`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/docs/syllabus.md) | Syllabus oficial de la universidad | **Autoridad máxima** sobre qué debe lograr el curso |
-| [`docs/planeador.md`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/docs/planeador.md) | Plan de curso clase a clase | **Autoridad** sobre qué se hace en cada sesión |
-| [`manifest.md`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/manifest.md) | Seguimiento de sesiones implementadas | Se actualiza **cada vez que se edita `toc.md`** |
-| [`toc.md`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/toc.md) | Navegación para el estudiante | Se deriva del manifest y del planeador |
+| [`docs/syllabus.md`](file:///Users/domicianorincon/GIT/SeminarioSoftware/docs/syllabus.md) | Syllabus oficial de la universidad | **Autoridad máxima** sobre qué debe lograr el curso |
+| [`docs/planeador.md`](file:///Users/domicianorincon/GIT/SeminarioSoftware/docs/planeador.md) | Plan de curso clase a clase | **Autoridad** sobre qué se hace en cada sesión |
+| [`manifest.md`](file:///Users/domicianorincon/GIT/SeminarioSoftware/manifest.md) | Seguimiento de sesiones implementadas | Se actualiza **cada vez que se edita `toc.md`** |
+| [`toc.md`](file:///Users/domicianorincon/GIT/SeminarioSoftware/toc.md) | Navegación para el estudiante | Se deriva del manifest y del planeador |
 
 ### Numeración y Correspondencias
 - El planeador numera las sesiones del bloque de la **17 a la 32**.
@@ -101,7 +101,7 @@ Las lecciones deben estar **ampliamente ilustradas mediante figuras vectoriales 
 - Cada SVG lleva `id` raíz único (`<svg id="fiPasos" ...>`) y **todo** selector de estilo va prefijado (`#fiPasos .card`).
 
 ### A. Consola: Frame de Terminal SVG
-Todo comando de consola se explica mediante un frame generado por [`tools/console_frame.py`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/tools/console_frame.py):
+Todo comando de consola se explica mediante un frame generado por [`tools/console_frame.py`](file:///Users/domicianorincon/GIT/SeminarioSoftware/tools/console_frame.py):
 - Ventana oscura con barra de título (`Terminal · <carpeta>`) sobre tarjeta clara.
 - **Prompt**: `carpeta> comando` (ej. `miapp1> flutter devices`). Nunca `$` ni `PS C:\>`.
 - Comando en blanco negrita; salida en gris claro; éxito en verde.
@@ -109,7 +109,7 @@ Todo comando de consola se explica mediante un frame generado por [`tools/consol
 - **Obligatorio**: Siempre acompañado inmediatamente debajo por un bloque cercado ` ```shell ` con el comando para facilitar el copiado.
 
 ### B. Código: Frame de Editor Anotado
-Los widgets y conceptos de código se explican con frames generados por [`tools/code_frame.py`](file:///Users/domicianorincon/Documents/GIT/Docencia/SeminarioSoftware/tools/code_frame.py):
+Los widgets y conceptos de código se explican con frames generados por [`tools/code_frame.py`](file:///Users/domicianorincon/GIT/SeminarioSoftware/tools/code_frame.py):
 - Editor oscuro a la izquierda, vista previa o tarjetas explicativas a la derecha.
 - Flechas de color que conectan cada propiedad con su efecto visual sin cruzarse.
 - **Obligatorio**: Siempre acompañado inmediatamente debajo por un bloque cercado ` ```dart ` con el código real.
